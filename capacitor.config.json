@@ -1,0 +1,8 @@
+{
+  "appId": "com.example.pricetracker",
+  "appName": "قیمت بازار",
+  "webDir": "www",
+  "plugins": {
+    "CapacitorHttp": { "enabled": true }
+  }
+}
